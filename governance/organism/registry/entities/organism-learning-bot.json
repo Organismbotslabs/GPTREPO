@@ -37,8 +37,8 @@
     "synapse-trainer",
     "weight-evolver"
   ],
-  "fitness_score": 0.578,
-  "fitness_evaluated": "2026-11-29T04:11:25.297Z",
+  "fitness_score": 0.589,
+  "fitness_evaluated": "2026-11-29T11:30:03.715Z",
   "capability_weights": {
     "gather_signals": 1.618,
     "train_synapses": 1.618,

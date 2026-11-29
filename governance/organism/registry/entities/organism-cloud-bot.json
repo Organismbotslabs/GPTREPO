@@ -32,8 +32,8 @@
     "worker-health",
     "edge-latency"
   ],
-  "fitness_score": 0.572,
-  "fitness_evaluated": "2026-11-29T04:11:25.295Z",
+  "fitness_score": 0.584,
+  "fitness_evaluated": "2026-11-29T11:30:03.713Z",
   "capability_weights": {
     "deploy_edge": 1.618,
     "manifest_gen": 1.618,
