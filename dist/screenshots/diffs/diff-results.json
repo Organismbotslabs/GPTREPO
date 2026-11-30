@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-26T13:32:55.701Z",
+  "timestamp": "2026-11-30T14:55:16.323Z",
   "total": 294,
   "changed": 54,
   "new": 0,
@@ -470,16 +470,16 @@
     {
       "file": "ext-edge-prompt-lab-sidepanel-desktop.png",
       "status": "changed",
-      "message": "Size delta: +1 bytes",
+      "message": "Size delta: +2 bytes",
       "baselineSize": 51458,
-      "currentSize": 51459
+      "currentSize": 51460
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel-mobile.png",
       "status": "changed",
-      "message": "Size delta: +5 bytes",
+      "message": "Size delta: +3 bytes",
       "baselineSize": 30176,
-      "currentSize": 30181
+      "currentSize": 30179
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel-tablet.png",
@@ -1193,30 +1193,30 @@
     {
       "file": "ext-signal-relay-adapter-popup-mobile.png",
       "status": "changed",
-      "message": "Size delta: -37 bytes",
+      "message": "Size delta: -31 bytes",
       "baselineSize": 30217,
-      "currentSize": 30180
+      "currentSize": 30186
     },
     {
       "file": "ext-signal-relay-adapter-popup-tablet.png",
       "status": "changed",
-      "message": "Size delta: -28 bytes",
+      "message": "Size delta: -22 bytes",
       "baselineSize": 34230,
-      "currentSize": 34202
+      "currentSize": 34208
     },
     {
       "file": "ext-signal-relay-adapter-sidepanel-desktop.png",
       "status": "changed",
-      "message": "Size delta: -43 bytes",
+      "message": "Size delta: -40 bytes",
       "baselineSize": 81335,
-      "currentSize": 81292
+      "currentSize": 81295
     },
     {
       "file": "ext-signal-relay-adapter-sidepanel-mobile.png",
       "status": "changed",
-      "message": "Size delta: -30 bytes",
+      "message": "Size delta: -41 bytes",
       "baselineSize": 38749,
-      "currentSize": 38719
+      "currentSize": 38708
     },
     {
       "file": "ext-signal-relay-adapter-sidepanel-tablet.png",
@@ -1560,23 +1560,23 @@
     {
       "file": "index-desktop.png",
       "status": "changed",
-      "message": "Size delta: +753 bytes",
+      "message": "Size delta: +936 bytes",
       "baselineSize": 905171,
-      "currentSize": 905924
+      "currentSize": 906107
     },
     {
       "file": "index-mobile.png",
       "status": "changed",
-      "message": "Size delta: +995 bytes",
+      "message": "Size delta: +1143 bytes",
       "baselineSize": 948412,
-      "currentSize": 949407
+      "currentSize": 949555
     },
     {
       "file": "index-tablet.png",
       "status": "changed",
-      "message": "Size delta: +1511 bytes",
+      "message": "Size delta: +1573 bytes",
       "baselineSize": 909810,
-      "currentSize": 911321
+      "currentSize": 911383
     },
     {
       "file": "index.png",
