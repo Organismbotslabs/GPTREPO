@@ -23,8 +23,8 @@
   "workflow": ".github/workflows/organism-sdk-bot.yml",
   "report": "docs/sdk-report.md",
   "microbots": [],
-  "fitness_score": 0.585,
-  "fitness_evaluated": "2026-11-30T12:56:40.646Z",
+  "fitness_score": 0.584,
+  "fitness_evaluated": "2026-12-01T05:30:53.522Z",
   "capability_weights": {
     "validate": 1.618,
     "package": 1.618,

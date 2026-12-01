@@ -28,7 +28,7 @@
   "report": "docs/release-report.md",
   "microbots": [],
   "fitness_score": 0.59,
-  "fitness_evaluated": "2026-11-30T12:56:40.645Z",
+  "fitness_evaluated": "2026-12-01T05:30:53.521Z",
   "capability_weights": {
     "build": 1.618,
     "release": 1.618,

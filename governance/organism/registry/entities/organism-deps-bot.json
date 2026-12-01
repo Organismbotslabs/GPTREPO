@@ -24,8 +24,8 @@
   "workflow": ".github/workflows/organism-deps-bot.yml",
   "report": "docs/dependency-freshness-report.md",
   "microbots": [],
-  "fitness_score": 0.569,
-  "fitness_evaluated": "2026-11-30T12:56:40.643Z",
+  "fitness_score": 0.586,
+  "fitness_evaluated": "2026-12-01T05:30:53.518Z",
   "capability_weights": {
     "dep_scan": 1.618,
     "staleness_check": 1.618,
