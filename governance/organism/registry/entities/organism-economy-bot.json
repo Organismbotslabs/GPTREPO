@@ -29,7 +29,7 @@
   "report": "docs/economy-dashboard.md",
   "microbots": [],
   "fitness_score": 0.581,
-  "fitness_evaluated": "2026-12-04T14:19:45.762Z",
+  "fitness_evaluated": "2026-12-04T22:19:11.822Z",
   "capability_weights": {
     "marketplace_analytics": 1.618,
     "sdk_tracking": 1.618,
