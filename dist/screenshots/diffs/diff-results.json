@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T03:27:14.328Z",
+  "timestamp": "2026-12-04T04:59:17.803Z",
   "total": 294,
   "changed": 54,
   "new": 0,
@@ -1214,9 +1214,9 @@
     {
       "file": "ext-signal-relay-adapter-sidepanel-mobile.png",
       "status": "changed",
-      "message": "Size delta: -30 bytes",
+      "message": "Size delta: -41 bytes",
       "baselineSize": 38749,
-      "currentSize": 38719
+      "currentSize": 38708
     },
     {
       "file": "ext-signal-relay-adapter-sidepanel-tablet.png",
@@ -1560,16 +1560,16 @@
     {
       "file": "index-desktop.png",
       "status": "changed",
-      "message": "Size delta: +741 bytes",
+      "message": "Size delta: +863 bytes",
       "baselineSize": 905171,
-      "currentSize": 905912
+      "currentSize": 906034
     },
     {
       "file": "index-mobile.png",
       "status": "changed",
-      "message": "Size delta: +1168 bytes",
+      "message": "Size delta: +1109 bytes",
       "baselineSize": 948412,
-      "currentSize": 949580
+      "currentSize": 949521
     },
     {
       "file": "index-tablet.png",
