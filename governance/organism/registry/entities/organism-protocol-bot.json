@@ -24,8 +24,8 @@
   "workflow": ".github/workflows/organism-protocol-bot.yml",
   "report": "docs/protocol-lint-report.md",
   "microbots": [],
-  "fitness_score": 0.626,
-  "fitness_evaluated": "2026-12-05T06:00:49.957Z",
+  "fitness_score": 0.578,
+  "fitness_evaluated": "2026-12-05T17:44:53.710Z",
   "capability_weights": {
     "lint": 1.618,
     "graph": 1.618,

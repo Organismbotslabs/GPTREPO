@@ -24,8 +24,8 @@
   "workflow": ".github/workflows/organism-visual-bot.yml",
   "report": "docs/visual-regression-report.md",
   "microbots": [],
-  "fitness_score": 0.542,
-  "fitness_evaluated": "2026-12-05T06:00:49.958Z",
+  "fitness_score": 0.558,
+  "fitness_evaluated": "2026-12-05T17:44:53.710Z",
   "capability_weights": {
     "screenshot": 1.612,
     "visual_diff": 1.612,

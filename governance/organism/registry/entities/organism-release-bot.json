@@ -27,8 +27,8 @@
   "workflow": ".github/workflows/release.yml",
   "report": "docs/release-report.md",
   "microbots": [],
-  "fitness_score": 0.558,
-  "fitness_evaluated": "2026-12-05T06:00:49.957Z",
+  "fitness_score": 0.536,
+  "fitness_evaluated": "2026-12-05T17:44:53.710Z",
   "capability_weights": {
     "build": 1.618,
     "release": 1.618,
