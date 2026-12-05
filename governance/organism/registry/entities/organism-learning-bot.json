@@ -38,7 +38,7 @@
     "weight-evolver"
   ],
   "fitness_score": 0.597,
-  "fitness_evaluated": "2026-12-04T22:19:11.823Z",
+  "fitness_evaluated": "2026-12-05T06:00:49.957Z",
   "capability_weights": {
     "gather_signals": 1.618,
     "train_synapses": 1.618,

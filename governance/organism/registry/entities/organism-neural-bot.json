@@ -24,8 +24,8 @@
   "workflow": ".github/workflows/organism-neural-bot.yml",
   "report": "docs/neural-graph-report.md",
   "microbots": [],
-  "fitness_score": 0.559,
-  "fitness_evaluated": "2026-12-04T22:19:11.823Z",
+  "fitness_score": 0.555,
+  "fitness_evaluated": "2026-12-05T06:00:49.957Z",
   "capability_weights": {
     "validate": 1.618,
     "graph": 1.618,
