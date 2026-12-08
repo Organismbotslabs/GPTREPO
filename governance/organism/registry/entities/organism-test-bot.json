@@ -24,7 +24,7 @@
   "report": "docs/test-health-dashboard.md",
   "microbots": [],
   "fitness_score": 0.557,
-  "fitness_evaluated": "2026-12-08T09:50:52.307Z",
+  "fitness_evaluated": "2026-12-08T23:06:20.401Z",
   "capability_weights": {
     "test": 1.618,
     "report": 1.618,
