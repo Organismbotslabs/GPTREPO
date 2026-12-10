@@ -32,8 +32,8 @@
     "link-checker",
     "graph-builder"
   ],
-  "fitness_score": 0.588,
-  "fitness_evaluated": "2026-12-10T02:24:09.666Z",
+  "fitness_score": 0.573,
+  "fitness_evaluated": "2026-12-10T17:43:29.622Z",
   "capability_weights": {
     "map": 1.618,
     "orphan_detect": 1.618,
