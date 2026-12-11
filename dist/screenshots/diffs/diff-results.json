@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T17:39:38.390Z",
+  "timestamp": "2026-12-11T20:28:44.852Z",
   "total": 294,
   "changed": 54,
   "new": 0,
@@ -470,23 +470,23 @@
     {
       "file": "ext-edge-prompt-lab-sidepanel-desktop.png",
       "status": "changed",
-      "message": "Size delta: +2 bytes",
+      "message": "Size delta: +1 bytes",
       "baselineSize": 51458,
-      "currentSize": 51460
+      "currentSize": 51459
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel-mobile.png",
       "status": "changed",
-      "message": "Size delta: +3 bytes",
+      "message": "Size delta: +5 bytes",
       "baselineSize": 30176,
-      "currentSize": 30179
+      "currentSize": 30181
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel-tablet.png",
       "status": "changed",
-      "message": "Size delta: +6 bytes",
+      "message": "Size delta: +4 bytes",
       "baselineSize": 39996,
-      "currentSize": 40002
+      "currentSize": 40000
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel.png",
@@ -582,23 +582,23 @@
     {
       "file": "ext-jarvis-popup-desktop.png",
       "status": "changed",
-      "message": "Size delta: +12 bytes",
+      "message": "Size delta: +22 bytes",
       "baselineSize": 48069,
-      "currentSize": 48081
+      "currentSize": 48091
     },
     {
       "file": "ext-jarvis-popup-mobile.png",
       "status": "changed",
-      "message": "Size delta: +12 bytes",
+      "message": "Size delta: +16 bytes",
       "baselineSize": 39289,
-      "currentSize": 39301
+      "currentSize": 39305
     },
     {
       "file": "ext-jarvis-popup-tablet.png",
       "status": "changed",
-      "message": "Size delta: +15 bytes",
+      "message": "Size delta: +24 bytes",
       "baselineSize": 42759,
-      "currentSize": 42774
+      "currentSize": 42783
     },
     {
       "file": "ext-jarvis-popup.png",
@@ -1200,16 +1200,16 @@
     {
       "file": "ext-signal-relay-adapter-popup-tablet.png",
       "status": "changed",
-      "message": "Size delta: -22 bytes",
+      "message": "Size delta: -28 bytes",
       "baselineSize": 34230,
-      "currentSize": 34208
+      "currentSize": 34202
     },
     {
       "file": "ext-signal-relay-adapter-sidepanel-desktop.png",
       "status": "changed",
-      "message": "Size delta: -43 bytes",
+      "message": "Size delta: -40 bytes",
       "baselineSize": 81335,
-      "currentSize": 81292
+      "currentSize": 81295
     },
     {
       "file": "ext-signal-relay-adapter-sidepanel-mobile.png",
@@ -1275,16 +1275,16 @@
     {
       "file": "ext-sovereign-alpha-popup-mobile.png",
       "status": "changed",
-      "message": "Size delta: +3 bytes",
+      "message": "Size delta: -9 bytes",
       "baselineSize": 21750,
-      "currentSize": 21753
+      "currentSize": 21741
     },
     {
       "file": "ext-sovereign-alpha-popup-tablet.png",
       "status": "changed",
-      "message": "Size delta: -3 bytes",
+      "message": "Size delta: -11 bytes",
       "baselineSize": 24550,
-      "currentSize": 24547
+      "currentSize": 24539
     },
     {
       "file": "ext-sovereign-alpha-popup.png",
@@ -1294,23 +1294,23 @@
     {
       "file": "ext-sovereign-alpha-sidepanel-desktop.png",
       "status": "changed",
-      "message": "Size delta: +3 bytes",
+      "message": "Size delta: +28 bytes",
       "baselineSize": 22193,
-      "currentSize": 22196
+      "currentSize": 22221
     },
     {
       "file": "ext-sovereign-alpha-sidepanel-mobile.png",
       "status": "changed",
-      "message": "Size delta: +1 bytes",
+      "message": "Size delta: +31 bytes",
       "baselineSize": 15613,
-      "currentSize": 15614
+      "currentSize": 15644
     },
     {
       "file": "ext-sovereign-alpha-sidepanel-tablet.png",
       "status": "changed",
-      "message": "Size delta: +1 bytes",
+      "message": "Size delta: +31 bytes",
       "baselineSize": 18232,
-      "currentSize": 18233
+      "currentSize": 18263
     },
     {
       "file": "ext-sovereign-alpha-sidepanel.png",
@@ -1560,23 +1560,23 @@
     {
       "file": "index-desktop.png",
       "status": "changed",
-      "message": "Size delta: +796 bytes",
+      "message": "Size delta: +1144 bytes",
       "baselineSize": 905171,
-      "currentSize": 905967
+      "currentSize": 906315
     },
     {
       "file": "index-mobile.png",
       "status": "changed",
-      "message": "Size delta: +1122 bytes",
+      "message": "Size delta: +903 bytes",
       "baselineSize": 948412,
-      "currentSize": 949534
+      "currentSize": 949315
     },
     {
       "file": "index-tablet.png",
       "status": "changed",
-      "message": "Size delta: +1504 bytes",
+      "message": "Size delta: +1706 bytes",
       "baselineSize": 909810,
-      "currentSize": 911314
+      "currentSize": 911516
     },
     {
       "file": "index.png",
