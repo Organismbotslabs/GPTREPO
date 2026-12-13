@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T19:18:29.719Z",
+  "timestamp": "2026-12-13T18:51:10.496Z",
   "total": 294,
   "changed": 54,
   "new": 0,
@@ -470,9 +470,9 @@
     {
       "file": "ext-edge-prompt-lab-sidepanel-desktop.png",
       "status": "changed",
-      "message": "Size delta: +2 bytes",
+      "message": "Size delta: +1 bytes",
       "baselineSize": 51458,
-      "currentSize": 51460
+      "currentSize": 51459
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel-mobile.png",
@@ -484,9 +484,9 @@
     {
       "file": "ext-edge-prompt-lab-sidepanel-tablet.png",
       "status": "changed",
-      "message": "Size delta: +6 bytes",
+      "message": "Size delta: +4 bytes",
       "baselineSize": 39996,
-      "currentSize": 40002
+      "currentSize": 40000
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel.png",
@@ -1200,9 +1200,9 @@
     {
       "file": "ext-signal-relay-adapter-popup-tablet.png",
       "status": "changed",
-      "message": "Size delta: -28 bytes",
+      "message": "Size delta: -22 bytes",
       "baselineSize": 34230,
-      "currentSize": 34202
+      "currentSize": 34208
     },
     {
       "file": "ext-signal-relay-adapter-sidepanel-desktop.png",
@@ -1560,23 +1560,23 @@
     {
       "file": "index-desktop.png",
       "status": "changed",
-      "message": "Size delta: +1092 bytes",
+      "message": "Size delta: +1272 bytes",
       "baselineSize": 905171,
-      "currentSize": 906263
+      "currentSize": 906443
     },
     {
       "file": "index-mobile.png",
       "status": "changed",
-      "message": "Size delta: +778 bytes",
+      "message": "Size delta: +913 bytes",
       "baselineSize": 948412,
-      "currentSize": 949190
+      "currentSize": 949325
     },
     {
       "file": "index-tablet.png",
       "status": "changed",
-      "message": "Size delta: +1815 bytes",
+      "message": "Size delta: +1714 bytes",
       "baselineSize": 909810,
-      "currentSize": 911625
+      "currentSize": 911524
     },
     {
       "file": "index.png",
