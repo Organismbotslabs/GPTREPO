@@ -26,8 +26,8 @@
   "workflow": ".github/workflows/deploy-icp.yml",
   "report": "docs/deploy-report.md",
   "microbots": [],
-  "fitness_score": 0.609,
-  "fitness_evaluated": "2026-12-13T07:19:07.653Z",
+  "fitness_score": 0.594,
+  "fitness_evaluated": "2026-12-13T10:29:08.817Z",
   "capability_weights": {
     "deploy_icp": 1.618,
     "deploy_pages": 1.618,

@@ -1,32 +1,32 @@
 # Evolution Report
 
-*Generated: 2026-12-06T04:30:44.541Z*
+*Generated: 2026-12-13T10:29:08.956Z*
 
 ## Fleet Fitness Overview
 
 | Metric | Value |
 |--------|-------|
 | Total Agents | 27 |
-| Average Fitness | 0.574 |
-| Max Fitness | 0.614 |
-| Min Fitness | 0.548 |
+| Average Fitness | 0.583 |
+| Max Fitness | 0.631 |
+| Min Fitness | 0.553 |
 
 ## Fitness Distribution
 
 | Status | Count | Percentage |
 |--------|-------|------------|
 | 🟢 Excellent (≥0.8) | 0 | 0% |
-| 🟡 Good (0.6-0.8) | 2 | 7% |
-| 🟠 Average (0.4-0.6) | 25 | 93% |
+| 🟡 Good (0.6-0.8) | 4 | 15% |
+| 🟠 Average (0.4-0.6) | 23 | 85% |
 | 🔴 Poor (<0.4) | 0 | 0% |
 
 ## Top Performers
 
-1. 🔷 **geometry-lock** — 0.614
-2. 🏛️ **organism-governance-bot** — 0.608
-3. 👑 **organism-alpha-bot** — 0.597
-4. 📦 **organism-sdk-bot** — 0.594
-5. 🧬 **organism-evolution-bot** — 0.590
+1. 🏛️ **organism-governance-bot** — 0.631
+2. ☁️ **organism-cloud-bot** — 0.623
+3. 🕷️ **organism-crawler-bot** — 0.618
+4. 🔷 **geometry-lock** — 0.616
+5. 📦 **organism-sdk-bot** — 0.595
 
 ## Candidates for Action
 
