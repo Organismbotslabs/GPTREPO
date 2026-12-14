@@ -29,8 +29,8 @@
   "workflow": ".github/workflows/organism-sentinel-bot.yml",
   "report": "docs/security-report.md",
   "microbots": [],
-  "fitness_score": 0.58,
-  "fitness_evaluated": "2026-12-13T10:29:08.819Z",
+  "fitness_score": 0.598,
+  "fitness_evaluated": "2026-12-14T00:31:31.794Z",
   "capability_weights": {
     "security_audit": 1.618,
     "csp_check": 1.618,
