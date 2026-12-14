@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T18:51:10.496Z",
+  "timestamp": "2026-12-14T20:26:23.424Z",
   "total": 294,
   "changed": 54,
   "new": 0,
@@ -1567,16 +1567,16 @@
     {
       "file": "index-mobile.png",
       "status": "changed",
-      "message": "Size delta: +913 bytes",
+      "message": "Size delta: +894 bytes",
       "baselineSize": 948412,
-      "currentSize": 949325
+      "currentSize": 949306
     },
     {
       "file": "index-tablet.png",
       "status": "changed",
-      "message": "Size delta: +1714 bytes",
+      "message": "Size delta: +1713 bytes",
       "baselineSize": 909810,
-      "currentSize": 911524
+      "currentSize": 911523
     },
     {
       "file": "index.png",
