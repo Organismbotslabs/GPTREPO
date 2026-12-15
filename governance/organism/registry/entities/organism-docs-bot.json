@@ -25,7 +25,7 @@
   "report": "docs/architecture-map.md",
   "microbots": [],
   "fitness_score": 0.593,
-  "fitness_evaluated": "2026-12-14T18:31:47.012Z",
+  "fitness_evaluated": "2026-12-15T15:16:08.223Z",
   "capability_weights": {
     "generate_docs": 1.618,
     "catalog": 1.618,
