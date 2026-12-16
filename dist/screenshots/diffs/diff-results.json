@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T00:01:55.642Z",
+  "timestamp": "2026-12-16T15:05:20.215Z",
   "total": 294,
   "changed": 54,
   "new": 0,
@@ -470,23 +470,23 @@
     {
       "file": "ext-edge-prompt-lab-sidepanel-desktop.png",
       "status": "changed",
-      "message": "Size delta: +2 bytes",
+      "message": "Size delta: +1 bytes",
       "baselineSize": 51458,
-      "currentSize": 51460
+      "currentSize": 51459
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel-mobile.png",
       "status": "changed",
-      "message": "Size delta: +3 bytes",
+      "message": "Size delta: +5 bytes",
       "baselineSize": 30176,
-      "currentSize": 30179
+      "currentSize": 30181
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel-tablet.png",
       "status": "changed",
-      "message": "Size delta: +6 bytes",
+      "message": "Size delta: +4 bytes",
       "baselineSize": 39996,
-      "currentSize": 40002
+      "currentSize": 40000
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel.png",
@@ -1200,23 +1200,23 @@
     {
       "file": "ext-signal-relay-adapter-popup-tablet.png",
       "status": "changed",
-      "message": "Size delta: -22 bytes",
+      "message": "Size delta: -28 bytes",
       "baselineSize": 34230,
-      "currentSize": 34208
+      "currentSize": 34202
     },
     {
       "file": "ext-signal-relay-adapter-sidepanel-desktop.png",
       "status": "changed",
-      "message": "Size delta: -43 bytes",
+      "message": "Size delta: -40 bytes",
       "baselineSize": 81335,
-      "currentSize": 81292
+      "currentSize": 81295
     },
     {
       "file": "ext-signal-relay-adapter-sidepanel-mobile.png",
       "status": "changed",
-      "message": "Size delta: -41 bytes",
+      "message": "Size delta: -30 bytes",
       "baselineSize": 38749,
-      "currentSize": 38708
+      "currentSize": 38719
     },
     {
       "file": "ext-signal-relay-adapter-sidepanel-tablet.png",
@@ -1560,9 +1560,9 @@
     {
       "file": "index-desktop.png",
       "status": "changed",
-      "message": "Size delta: +1243 bytes",
+      "message": "Size delta: +1155 bytes",
       "baselineSize": 905171,
-      "currentSize": 906414
+      "currentSize": 906326
     },
     {
       "file": "index-mobile.png",
