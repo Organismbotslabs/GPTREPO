@@ -23,8 +23,8 @@
   "workflow": ".github/workflows/organism-test-bot.yml",
   "report": "docs/test-health-dashboard.md",
   "microbots": [],
-  "fitness_score": 0.563,
-  "fitness_evaluated": "2026-12-18T03:57:03.075Z",
+  "fitness_score": 0.564,
+  "fitness_evaluated": "2026-12-18T11:59:28.350Z",
   "capability_weights": {
     "test": 1.618,
     "report": 1.618,
