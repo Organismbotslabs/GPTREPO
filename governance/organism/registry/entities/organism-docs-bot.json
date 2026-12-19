@@ -24,8 +24,8 @@
   "workflow": ".github/workflows/organism-docs-bot.yml",
   "report": "docs/architecture-map.md",
   "microbots": [],
-  "fitness_score": 0.566,
-  "fitness_evaluated": "2026-12-18T21:35:50.106Z",
+  "fitness_score": 0.606,
+  "fitness_evaluated": "2026-12-19T03:53:05.548Z",
   "capability_weights": {
     "generate_docs": 1.618,
     "catalog": 1.618,
