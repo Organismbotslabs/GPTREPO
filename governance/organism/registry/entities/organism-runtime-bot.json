@@ -35,8 +35,8 @@
     "agent-vitals",
     "contract-watcher"
   ],
-  "fitness_score": 0.574,
-  "fitness_evaluated": "2026-12-19T16:31:29.994Z",
+  "fitness_score": 0.562,
+  "fitness_evaluated": "2026-12-19T20:53:05.689Z",
   "capability_weights": {
     "runtime_probe": 1.618,
     "contract_validate": 1.618,
