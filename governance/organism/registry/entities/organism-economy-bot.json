@@ -28,8 +28,8 @@
   "workflow": ".github/workflows/organism-economy-bot.yml",
   "report": "docs/economy-dashboard.md",
   "microbots": [],
-  "fitness_score": 0.61,
-  "fitness_evaluated": "2026-12-19T03:53:05.548Z",
+  "fitness_score": 0.588,
+  "fitness_evaluated": "2026-12-19T11:29:43.090Z",
   "capability_weights": {
     "marketplace_analytics": 1.618,
     "sdk_tracking": 1.618,
