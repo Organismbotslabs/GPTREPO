@@ -25,8 +25,8 @@
   "workflow": ".github/workflows/organism-alpha-bot.yml",
   "report": "docs/fleet-report.md",
   "microbots": [],
-  "fitness_score": 0.619,
-  "fitness_evaluated": "2026-12-20T16:50:21.554Z",
+  "fitness_score": 0.585,
+  "fitness_evaluated": "2026-12-20T21:05:38.129Z",
   "capability_weights": {
     "orchestrate": 1.618,
     "census": 1.618,
