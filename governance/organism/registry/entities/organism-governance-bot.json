@@ -40,8 +40,8 @@
   "meta_report": "docs/governance-meta-report.md",
   "audit_log": "dist/governance/audit-log.jsonl",
   "microbots": [],
-  "fitness_score": 0.623,
-  "fitness_evaluated": "2026-12-21T14:15:15.749Z",
+  "fitness_score": 0.625,
+  "fitness_evaluated": "2026-12-21T22:23:12.363Z",
   "capability_weights": {
     "apply_cpl_l": 1.618,
     "run_cpl_p": 1.618,
