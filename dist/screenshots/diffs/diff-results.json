@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T10:20:51.791Z",
+  "timestamp": "2026-12-22T11:00:21.805Z",
   "total": 294,
   "changed": 54,
   "new": 0,
@@ -477,9 +477,9 @@
     {
       "file": "ext-edge-prompt-lab-sidepanel-mobile.png",
       "status": "changed",
-      "message": "Size delta: +3 bytes",
+      "message": "Size delta: +5 bytes",
       "baselineSize": 30176,
-      "currentSize": 30179
+      "currentSize": 30181
     },
     {
       "file": "ext-edge-prompt-lab-sidepanel-tablet.png",
@@ -1193,9 +1193,9 @@
     {
       "file": "ext-signal-relay-adapter-popup-mobile.png",
       "status": "changed",
-      "message": "Size delta: -31 bytes",
+      "message": "Size delta: -36 bytes",
       "baselineSize": 30217,
-      "currentSize": 30186
+      "currentSize": 30181
     },
     {
       "file": "ext-signal-relay-adapter-popup-tablet.png",
@@ -1560,23 +1560,23 @@
     {
       "file": "index-desktop.png",
       "status": "changed",
-      "message": "Size delta: +1245 bytes",
+      "message": "Size delta: +1243 bytes",
       "baselineSize": 905171,
-      "currentSize": 906416
+      "currentSize": 906414
     },
     {
       "file": "index-mobile.png",
       "status": "changed",
-      "message": "Size delta: +914 bytes",
+      "message": "Size delta: +778 bytes",
       "baselineSize": 948412,
-      "currentSize": 949326
+      "currentSize": 949190
     },
     {
       "file": "index-tablet.png",
       "status": "changed",
-      "message": "Size delta: +1753 bytes",
+      "message": "Size delta: +1716 bytes",
       "baselineSize": 909810,
-      "currentSize": 911563
+      "currentSize": 911526
     },
     {
       "file": "index.png",
