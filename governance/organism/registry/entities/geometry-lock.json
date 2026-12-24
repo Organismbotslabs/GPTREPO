@@ -61,8 +61,8 @@
   "sdk": "sdk/geometry-lock/",
   "report": "docs/geometry-lock-report.md",
   "microbots": [],
-  "fitness_score": 0.691,
-  "fitness_evaluated": "2026-12-24T01:10:13.347Z",
+  "fitness_score": 0.669,
+  "fitness_evaluated": "2026-12-24T18:18:38.886Z",
   "capability_weights": {
     "geometric_key_generation": 1.618,
     "phase_resonance_validation": 1.618,
