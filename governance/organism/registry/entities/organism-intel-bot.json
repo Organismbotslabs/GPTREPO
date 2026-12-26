@@ -29,8 +29,8 @@
     "report-aggregator",
     "pattern-detector"
   ],
-  "fitness_score": 0.586,
-  "fitness_evaluated": "2026-12-26T00:54:42.755Z",
+  "fitness_score": 0.593,
+  "fitness_evaluated": "2026-12-26T09:26:36.381Z",
   "capability_weights": {
     "aggregate_reports": 1.618,
     "pattern_detect": 1.618,
