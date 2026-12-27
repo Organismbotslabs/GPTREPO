@@ -23,8 +23,8 @@
   "workflow": ".github/workflows/build-extensions.yml",
   "report": "docs/build-report.md",
   "microbots": [],
-  "fitness_score": 0.542,
-  "fitness_evaluated": "2026-12-27T04:20:40.878Z",
+  "fitness_score": 0.574,
+  "fitness_evaluated": "2026-12-27T12:40:54.198Z",
   "capability_weights": {
     "build": 1.618,
     "package": 1.618,

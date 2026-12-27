@@ -23,10 +23,10 @@
   "workflow": ".github/workflows/organism-commit-bot.yml",
   "report": "docs/commit-report.md",
   "generation": 1,
-  "fitness_score": 0.564,
+  "fitness_score": 0.607,
   "created_at": "2026-05-24T06:00:00.000Z",
   "created_by": "atlas://human/operator",
-  "fitness_evaluated": "2026-12-27T04:20:40.878Z",
+  "fitness_evaluated": "2026-12-27T12:40:54.198Z",
   "capability_weights": {
     "commit": 1.618,
     "classify": 1.618,
