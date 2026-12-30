@@ -25,8 +25,8 @@
   "workflow": ".github/workflows/organism-sandcastle-bot.yml",
   "report": "docs/sandcastle-report.md",
   "microbots": [],
-  "fitness_score": 0.576,
-  "fitness_evaluated": "2026-12-29T21:44:16.117Z",
+  "fitness_score": 0.58,
+  "fitness_evaluated": "2026-12-30T04:58:01.574Z",
   "capability_weights": {
     "build": 1.618,
     "test": 1.618,
