@@ -26,7 +26,7 @@
   "report": "docs/sandcastle-report.md",
   "microbots": [],
   "fitness_score": 0.599,
-  "fitness_evaluated": "2026-12-30T13:40:54.558Z",
+  "fitness_evaluated": "2026-12-30T21:03:17.277Z",
   "capability_weights": {
     "build": 1.618,
     "test": 1.618,
