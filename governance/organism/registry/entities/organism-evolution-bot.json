@@ -25,10 +25,10 @@
   "workflow": ".github/workflows/organism-evolution-bot.yml",
   "report": "docs/evolution-report.md",
   "generation": 1,
-  "fitness_score": 0.559,
+  "fitness_score": 0.541,
   "created_at": "2026-05-24T06:00:00.000Z",
   "created_by": "atlas://human/operator",
-  "fitness_evaluated": "2027-01-01T21:34:49.079Z",
+  "fitness_evaluated": "2027-01-02T04:52:26.378Z",
   "capability_weights": {
     "evaluate": 1.618,
     "hebbian_update": 1.618,

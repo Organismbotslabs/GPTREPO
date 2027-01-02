@@ -35,8 +35,8 @@
     "threat-scanner",
     "surface-mapper"
   ],
-  "fitness_score": 0.577,
-  "fitness_evaluated": "2027-01-01T21:34:49.078Z",
+  "fitness_score": 0.6,
+  "fitness_evaluated": "2027-01-02T04:52:26.377Z",
   "capability_weights": {
     "threat_scan": 1.618,
     "surface_map": 1.618,
